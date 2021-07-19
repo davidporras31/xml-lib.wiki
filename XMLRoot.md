@@ -205,3 +205,27 @@ parameter: no parameter
 
 return:
 return number of child in this tag
+## for_each
+This is a function for invoke function on all child of the current instance and on the current instance
+
+function:
+`void for_each(function<void(XMLRoot *,void *)> prefunc, void * args = NULL)`
+`void for_each(function<void(XMLRoot *,void *)> prefunc, function<void(XMLRoot *,void *)> postfunc, void * args = NULL)`
+
+parameter
+* prefunc, the function to invoke, the first parameter is the current instance executed, the final parameter is the data of args parameter
+* postfunc, the function to invoke after invoke all child, the first parameter is the current instance executed, the final parameter is the data of args parameter
+* args, one common parameter to use on the loop
+
+return: void
+## is_wihtespace
+This is a function for finding if the char is wihtespace
+
+function:
+`static bool is_wihtespace(char text)`
+
+parameter
+* text, the char
+
+return: 
+true if text is wihtespace
