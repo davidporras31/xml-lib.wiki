@@ -208,8 +208,8 @@ return number of child in this tag
 ## for_each
 This is a function for invoke function on all child of the current instance and on the current instance
 
-function:
-`void for_each(function<void(XMLRoot *,void *)> prefunc, void * args = NULL)`
+functions:
+`void for_each(function<void(XMLRoot *,void *)> prefunc, void * args = NULL)` <br>
 `void for_each(function<void(XMLRoot *,void *)> prefunc, function<void(XMLRoot *,void *)> postfunc, void * args = NULL)`
 
 parameter
