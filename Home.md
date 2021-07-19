@@ -8,4 +8,4 @@ XML-lib is split in 3 part :
 
 On this web site you will find all documentation and example about the library.
 
-curent library version : 0.3
+curent library version : 0.4
