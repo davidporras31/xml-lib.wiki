@@ -1,4 +1,3 @@
-# XMLRoot
 XMLRoot is a base class for modify and construct XML data
 ## set_tag_name
 This is a method for modify tag name
